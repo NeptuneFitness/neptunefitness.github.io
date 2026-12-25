@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.neptunefitness",
+      "sha256_cert_fingerprints": [
+        "49:2D:1E:51:57:92:5F:E1:11:E8:29:D3:35:EC:3B:5E:6A:43:90:13:1D:BD:E0:EF:42:E5:93:43:8C:97:51:1D"
+      ]
+    }
+  }
+]
