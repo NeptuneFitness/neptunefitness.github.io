@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "893U3U4RN6.com.neptunefitness"
+        ],
+        "components": [
+          {
+            "/": "/s"
+          },
+          {
+            "/": "/t"
+          }
+        ]
+      }
+    ]
+  }
+}
